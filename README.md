@@ -32,7 +32,7 @@
 
 ## Releases
 
-Releases follow the [shared Release Please guide](https://github.com/studioraz/ci-templates/blob/master/docs/release-please.md).
+Releases follow the [shared Release Please guide](https://github.com/studioraz/ci-workflows-public/blob/master/docs/release-please.md).
 Use PR titles with `added:`, `updated:`, or `removed:` prefixes, for example
 `added: new checkout translations`, `updated: improve existing translations`, or
 `removed: obsolete translations`. These appear under **Added**, **Updated**, and
@@ -58,5 +58,5 @@ and updates the root `CHANGELOG.md`.
 Enrollment preserves existing release history (verified baseline `2.0.5`).
 
 The optional `RELEASE_TOKEN` is forwarded to the shared workflow. Without it,
-`GITHUB_TOKEN` is used and bot-created PRs do not trigger PR-title CI. Supply a PAT or
+`GITHUB_TOKEN` is used and bot-created PRs do not trigger CI. Supply a PAT or
 GitHub App token when those checks are required.

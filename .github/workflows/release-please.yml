@@ -13,6 +13,6 @@ permissions:
 
 jobs:
   call-release-please:
-    uses: studioraz/ci-templates/.github/workflows/release-please.yml@master
+    uses: studioraz/ci-workflows-public/.github/workflows/release-please.yml@master
     secrets:
       token: ${{ secrets.RELEASE_TOKEN }}
