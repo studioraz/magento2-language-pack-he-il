@@ -2401,15 +2401,15 @@ Group Name,שם קבוצה
 Maximum length must be less then %1 characters.,האורך המרבי חייב להיות קטן מ-%1 תווים.
 The customer is now assigned to Customer Group %s.,הלקוח משויך כעת לקבוצת הלקוחות %s.
 Would you like to change the Customer Group for this order?,לשנות את קבוצת הלקוחות עבור הזמנה זו?
-The VAT ID is valid.,"מזהה המע""מ תקין."
-The VAT ID entered (%s) is not a valid VAT ID.,"מספר המע""מ שהוזן (%s) אינו תקין."
-The VAT ID is valid. The current Customer Group will be used.,"מזהה המע""מ תקין. ייעשה שימוש בקבוצת הלקוחות הנוכחית."
-The VAT ID is valid but no Customer Group is assigned for it.,"מזהה המע""מ תקין, אך לא משויכת אליו קבוצת לקוחות."
-"Based on the VAT ID, the customer belongs to the Customer Group %s.","לפי מספר המע""מ, הלקוח שייך לקבוצת הלקוחות %s."
-Something went wrong while validating the VAT ID.,משהו השתבש במהלך אימות מזהה המע״מ.
+The VAT ID is valid.,מספר הח״פ תקין.
+The VAT ID entered (%s) is not a valid VAT ID.,מספר הח״פ שהוזן (%s) אינו תקין.
+The VAT ID is valid. The current Customer Group will be used.,מספר הח״פ תקין. ייעשה שימוש בקבוצת הלקוחות הנוכחית.
+The VAT ID is valid but no Customer Group is assigned for it.,"מספר הח״פ תקין, אך לא משויכת אליו קבוצת לקוחות."
+"Based on the VAT ID, the customer belongs to the Customer Group %s.","לפי מספר הח״פ, הלקוח שייך לקבוצת הלקוחות %s."
+Something went wrong while validating the VAT ID.,משהו השתבש במהלך אימות מספר הח״פ.
 The customer would belong to Customer Group %s.,הלקוח יהיה שייך לקבוצת לקוחות %s.
 There was an error detecting Customer Group.,אירעה שגיאה בזיהוי קבוצת הלקוחות.
-Validate VAT Number,אימות מספר מע״מ
+Validate VAT Number,אימות מספר ח״פ
 Date of Birth,תאריך לידה
 Bad request.,בקשה שגויה.
 This confirmation key is invalid or has expired.,מפתח אישור זה אינו תקין או שפג תוקפו.
@@ -2506,12 +2506,12 @@ Please enter a valid date less than or equal to %1 at %2.,יש להזין תאר
 Customer Group already exists.,קבוצת הלקוחות כבר קיימת.
 Cannot delete group.,לא ניתן למחוק את הקבוצה.
 PHP SOAP extension is required.,נדרשת הרחבת PHP SOAP.
-VAT Number is valid.,"מספר המע""מ תקין."
-Please enter a valid VAT number.,"יש להזין מספר מע""מ תקין."
-Your VAT ID was successfully validated.,"מזהה המע""מ שלך אומת בהצלחה."
+VAT Number is valid.,מספר הח״פ תקין.
+Please enter a valid VAT number.,יש להזין מספר ח״פ תקין.
+Your VAT ID was successfully validated.,מספר הח״פ שלך אומת בהצלחה.
 You will be charged tax.,החיוב יכלול מס.
 You will not be charged tax.,החיוב לא יכלול מס.
-The VAT ID entered (%1) is not a valid VAT ID.,"מזהה המע""מ שהוזן (%1) אינו תקין."
+The VAT ID entered (%1) is not a valid VAT ID.,מספר הח״פ שהוזן (%1) אינו תקין.
 Your Tax ID cannot be validated.,לא ניתן לאמת את מזהה המס שלך.
 Male,זכר
 Female,נקבה
@@ -2598,8 +2598,8 @@ All Customers,כל הלקוחות
 Now Online,מחוברים כעת
 Share Customer Accounts,שיתוף חשבונות לקוח
 Validate on Each Transaction,אמת בכל עסקה
-Show VAT Number on Storefront,"הצגת מספר מע""מ בחזית החנות"
-"To show VAT number on Storefront, set Show VAT Number on Storefront option to Yes.","כדי להציג את מספר המע""מ בחזית החנות, יש להגדיר את ""הצגת מספר מע""מ בחזית החנות"" ל""כן""."
+Show VAT Number on Storefront,הצגת מספר ח״פ בחזית החנות
+"To show VAT number on Storefront, set Show VAT Number on Storefront option to Yes.","כדי להציג את מספר הח״פ בחזית החנות, יש להגדיר את ""הצגת מספר ח״פ בחזית החנות"" ל""כן""."
 Default Welcome Email,אימייל ברוכים הבאים - ברירת מחדל
 Default Welcome Email Without Password,אימייל ברוכים הבאים ללא סיסמה - ברירת מחדל
 Require Emails Confirmation,לדרוש אימות אימייל
@@ -7321,7 +7321,7 @@ Used,נוצל
 Select the appropriate template for the email notifications.,Select the appropriate template for the email notifications.
 List Name,List Name
 Users,משתמשים
-VAT Number,"מספר מע""מ"
+VAT Number,מספר ח״פ
 Total number of Lists the item is present in,Total number of Lists the item is present in
 Number of Wish Lists,מספר רשימות המשאלות
 Number of Requisition Lists,Number of Requisition Lists
@@ -8304,18 +8304,18 @@ Customer address has been updated.,כתובת הלקוח עודכנה.
 Customers Section,אזור לקוחות
 Default Email Domain,דומיין אימייל ברירת מחדל
 Default Group,קבוצת ברירת מחדל
-Default Value for Disable Automatic Group Changes Based on VAT ID,"ערך ברירת מחדל להשבתת שינוי קבוצה אוטומטי לפי מספר מע""מ"
+Default Value for Disable Automatic Group Changes Based on VAT ID,ערך ברירת מחדל להשבתת שינוי קבוצה אוטומטי לפי מספר ח״פ
 Default billing address has been changed.,כתובת החיוב של ברירת המחדל עודכנה.
 Default shipping address has been changed.,כתובת המשלוח של ברירת המחדל עודכנה.
 Delete address,מחיקת כתובת
-Disable Automatic Group Change Based on VAT ID,"השבתת שינוי קבוצה אוטומטי לפי מספר מע""מ"
+Disable Automatic Group Change Based on VAT ID,השבתת שינוי קבוצה אוטומטי לפי מספר ח״פ
 Enable Automatic Assignment to Customer Group,הפעלת שיוך אוטומטי לקבוצת לקוחות
-Error during VAT Number verification.,"שגיאה באימות מספר המע""מ."
+Error during VAT Number verification.,שגיאה באימות מספר הח״פ.
 Excluded Website(s),אתרים מוחרגים
 Full Match,התאמה מלאה
-Group for Invalid VAT ID,"קבוצה למספר מע""מ לא תקין"
-Group for Valid VAT ID - Domestic,"קבוצה למספר מע""מ תקין - מקומי"
-Group for Valid VAT ID - Intra-Union,"קבוצה למספר מע""מ תקין - בתוך האיחוד"
+Group for Invalid VAT ID,קבוצה למספר ח״פ לא תקין
+Group for Valid VAT ID - Domestic,קבוצה למספר ח״פ תקין - מקומי
+Group for Valid VAT ID - Intra-Union,קבוצה למספר ח״פ תקין - בתוך האיחוד
 "If your Magento installation has multiple websites, you can edit the scope to associate the customer with a specific site.","אם בהתקנת ה-Magento שלך יש מספר אתרים, ניתן לערוך את הטווח כדי לשייך את הלקוח לאתר מסוים."
 Invalidate tokens,ביטול טוקנים
 Leave empty for default (15 minutes).,יש להשאיר ריק לברירת המחדל (15 דקות).
@@ -8353,14 +8353,14 @@ Show Fax,הצגת פקס
 Show Gender,הצגת מגדר
 Show Middle Name (initial),הצגת שם אמצעי (אות ראשונה)
 Show Suffix,הצגת סיומת לשם
-Show Tax/VAT Number,"הצגת מספר מס/מע""מ"
+Show Tax/VAT Number,הצגת מספר מס/ח״פ
 Show Telephone,הצגת טלפון
 Something went wrong while saving file.,משהו השתבש בעת שמירת הקובץ.
 Subscribed,רשום
 Subscribed on Store View,רשום בתצוגת חנות
 Suffix Dropdown Options,אפשרויות רשימת סיומות לשם
 Tax Calculation Based On,חישוב מס לפי
-Tax VAT Number,"מספר מע""מ"
+Tax VAT Number,מספר ח״פ
 Text One Line,טקסט בשורה אחת
 The Store View selected for sending Welcome email from is not related to the customer's associated website.,תצוגת החנות שנבחרה לשליחת אימייל ברוכים הבאים אינה קשורה לאתר המשויך ללקוח.
 The customer ID isn't defined.,לא הוגדר מזהה לקוח.
